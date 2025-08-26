@@ -1,9 +1,9 @@
 <template>
   <section id="home" class="hero">
     <div class="container">
-      <h1>Psicóloga Beatriz Neves</h1>
+      <h1>Psicóloga Aldenir Reis</h1>
       <p>Transformando vidas através da psicologia.</p>
-      <a href="#contato" class="btn">Agende uma sessão</a>
+      <a href="#contato" class="btn">Agendar sua sessão</a>
     </div>
   </section>
 </template>
@@ -20,9 +20,9 @@ export default defineComponent({
 .hero {
   min-height: 100vh;
   display: flex;
-  align-items: center;
+  align-items: right;
   justify-content: center;
-  background: linear-gradient(to right, #6b5b95, #8d6ba0);
+  background-image: url('@/assets/bg1-1.jpg');
   color: #fff;
 
   .container {
@@ -39,10 +39,11 @@ export default defineComponent({
     }
 
     .btn {
-      background: #fff;
-      color: #6b5b95;
+      font-family: Arial, Helvetica, sans-serif;
+      background: #612626;
+      color: #ffffff;
       padding: 1rem 2rem;
-      border-radius: 8px;
+      border-radius: 20px;
       font-weight: bold;
       text-decoration: none;
       transition: 0.3s;
